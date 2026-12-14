@@ -34,14 +34,18 @@ int main() {
             double a, h;
             cout << "Введите стороны a и h: ";
             cin >> a >> h;
-            cout << "Площадь = " << parallelogramarea(a, h) << "\n";
+            cout << "Площадь = " << parallelogramArea(a, h) << "\n";
             break;
         }
+        case 0:
+            cout << "Работа завершена.\n";
+            break;
         default:
             if (choice != 0)
                 cout << "Неверный пункт\n";
             break;
         }
+
     } while (choice != 0);
 
     return 0;
