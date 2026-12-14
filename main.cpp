@@ -2,13 +2,14 @@
 // Команда: Добричев (в. 6, техлид), Козлов (в. 9), Сартаков (в. 22).
 #include <iostream>
 // === БЛОК ПОДКЛЮЧЕНИЙ: каждый участник добавляет свой заголовочный файл ===
- #include "dobrichev.h"
- #include "kozlov.h"
- #include "sartakov.h"
+//#include "dobrichev.h"
+//#include "kozlov.h"
+#include "sartakov.h"
 // === КОНЕЦ БЛОКА ПОДКЛЮЧЕНИЙ ===
 using namespace std;
 int main() {
   int choice;
+  double v0, a, t;
   do {
     cout << "\n=== Командный проект: сборник расчётов ===\n";
     // === БЛОК МЕНЮ: каждый участник добавляет свои пункты ===
